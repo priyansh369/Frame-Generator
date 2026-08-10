@@ -1,6 +1,6 @@
 :root {
   color-scheme: dark;
-  font-family: "Trebuchet MS", "Segoe UI", "Helvetica Neue", sans-serif;
+  font-family: 'Poppins', "Trebuchet MS", "Segoe UI", "Helvetica Neue", sans-serif;
   background: #06131b;
   color: #f6f2e9;
 }
@@ -457,6 +457,66 @@ input[type='range'] {
   gap: 10px;
   align-items: center;
 }
+
+/* Section heading with numbered badge like mockup */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  color: #dfffe8;
+}
+.section-number {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 8px;
+  background: linear-gradient(180deg,#203d25,#16301f);
+  border: 1px solid rgba(137,255,110,0.08);
+  display: grid;
+  place-items: center;
+  color: #bfffd8;
+  font-weight: 800;
+  box-shadow: 0 4px 14px rgba(67,196,183,0.06);
+}
+
+/* Frame style tiles */
+.style-tiles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.style-tile {
+  border-radius: 10px;
+  padding: 8px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.06));
+  border: 1px solid rgba(67,196,183,0.06);
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #dfffe8;
+  font-weight: 700;
+  cursor: pointer;
+}
+.style-tile.selected {
+  box-shadow: 0 8px 28px rgba(137,255,110,0.08), 0 0 6px rgba(67,196,183,0.06) inset;
+  border: 1px solid rgba(137,255,110,0.18);
+}
+
+/* CTA row styling */
+.cta-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* Minor button refinements */
+.ghost {
+  background: linear-gradient(180deg, rgba(0,0,0,0.06), rgba(255,255,255,0.01));
+  border: 1px solid rgba(67,196,183,0.06);
+}
+
 
 /* Neon glow and subtle animations */
 .preview-circle::after {
