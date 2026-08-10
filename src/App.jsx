@@ -301,28 +301,48 @@ function App() {
           Upload once, adjust the crop if needed, then download a polished square graphic ready
           for your profile or a quick share.
         </p>
-
-        <label className="upload-cta" htmlFor="photo-upload">
-          <span>Upload your photo</span>
-          <small>JPG, PNG, HEIC</small>
-          <input
-            id="photo-upload"
-            ref={fileInputRef}
-            type="file"
-            accept="image/jpeg,image/png,image/heic,image/heif"
-            onChange={onSelectFile}
-          />
-        </label>
-
-        <div className="microcopy">
-          <span>No login.</span>
-          <span>No signup.</span>
-          <span>{shareHint}</span>
-        </div>
       </section>
 
-      <section className={`workbench ${hasImage ? 'ready' : ''}`}>
-        <div className="frame-card">
+      <section className="workbench">
+        <div className="left-stack">
+          <div className="section-block">
+            <div className="section-header"><div className="section-number">01</div><div>Upload your photo</div></div>
+            <label className="upload-cta" htmlFor="photo-upload">
+              <span>Choose Photo</span>
+              <small>JPG, PNG, HEIC</small>
+              <input
+                id="photo-upload"
+                ref={fileInputRef}
+                type="file"
+                accept="image/jpeg,image/png,image/heic,image/heif"
+                onChange={onSelectFile}
+              />
+            </label>
+            <div className="microcopy" style={{marginTop:12}}>
+              <span>No login.</span>
+              <span>No signup.</span>
+              <span>{shareHint}</span>
+            </div>
+          </div>
+
+          <div className="section-block">
+            <div className="section-header"><div className="section-number">02</div><div>Your details</div></div>
+            <div style={{marginTop:8}}>
+              <input className="compact-field" placeholder="Your name" value={"Priyanka Bhandari"} readOnly />
+            </div>
+          </div>
+
+          <div className="section-block">
+            <div className="section-header"><div className="section-number">03</div><div>Choose your frame style</div></div>
+            <div className="style-tiles" style={{marginTop:10}}>
+              <div className="style-tile selected">Neon Coast</div>
+              <div className="style-tile">Cyber Terminal</div>
+              <div className="style-tile">Sunset Waves</div>
+              <div className="style-tile">Tropical Grid</div>
+            </div>
+          </div>
+        </div>
+          <div className="frame-card">
           {!hasImage ? (
             <div className="empty-state">
               <div className="empty-art">
